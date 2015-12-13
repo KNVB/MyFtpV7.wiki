@@ -1,7 +1,7 @@
 #MyFtpV7
 
 Build a FTP server software is my dream!!!
-I cannot found a open source ftp server which is both support UTF-8 and quota feature, so I built one.
+I cannot found a open source ftp server which support both UTF-8 and quota feature, so I built one.
 
 ##Configuration
 /conf/server-config contains server parameter such as:
